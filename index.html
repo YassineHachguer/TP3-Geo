@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Déchets DEEE par département</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+
+  <h1>Évolution des déchets DEEE en France</h1>
+  <p class="subtitle">Tonnage collecté en déchèterie par département</p>
+
+  <div class="controls">
+    <label for="slider">
+      Année : <strong id="annee-label">2009</strong>
+    </label>
+    <input
+      id="slider"
+      type="range"
+      min="0"
+      max="6"
+      step="1"
+      value="0"
+    >
+  </div>
+
+  <div id="tooltip"></div>
+
+  <svg id="map"></svg>
+
+  <script src="script.js"></script>
+</body>
+</html>
